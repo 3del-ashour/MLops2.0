@@ -1,0 +1,26 @@
+{
+  "sales-quantity-classifier": [
+    {
+      "model_uri": "/Users/adelashour/Desktop/MLOPS-pipeline/model_artifacts/final_low_vs_rest_xgb.json",
+      "metrics": {
+        "split": "test",
+        "accuracy": 0.6417024385788657,
+        "precision": 0.4829391891891892,
+        "recall": 0.7683418435904327,
+        "f1": 0.593092002904263
+      },
+      "registered_at": "2025-12-28T15:46:35.705756Z"
+    },
+    {
+      "model_uri": "/Users/adelashour/Desktop/MLOPS-pipeline/model_artifacts/final_low_vs_rest_xgb.json",
+      "metrics": {
+        "split": "test",
+        "accuracy": 0.6417024385788657,
+        "precision": 0.4829391891891892,
+        "recall": 0.7683418435904327,
+        "f1": 0.593092002904263
+      },
+      "registered_at": "2025-12-28T15:49:24.341885Z"
+    }
+  ]
+}
